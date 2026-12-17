@@ -11,6 +11,13 @@
 <a href="https://github.com/sarthak-135/College-AI"><img width="49%" src="./cards/college-ai.svg" alt="College AI — Narrow down colleges by rank, branch, location and budget."></a>
 <a href="https://github.com/sarthak-135/CaterServe-Templet"><img width="49%" src="./cards/caterserve.svg" alt="CaterServe — A website template for a catering service."></a>
 
+### More projects
+
+| Project | What I built | Tools |
+| --- | --- | --- |
+| [Handwriting Studio](https://github.com/sarthak-135/Handwrtting) | Turn typed text into a page using scanned handwriting samples. | Python, Tkinter, OpenCV |
+| [Life Coffee](https://github.com/sarthak-135/E-Commerce-Website-) | Explore a coffee shop menu and try a sample contact flow. | HTML, CSS |
+
 ### Tools I use
 
 `Python`  `OpenCV`  `Flutter`  `JavaScript`  `Linux`  `Git`
